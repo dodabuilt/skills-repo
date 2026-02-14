@@ -1,0 +1,15 @@
+[
+  {
+    "category": "documentation",
+    "description": "Add Quick Start section to README.md between project description and Skills Included table",
+    "steps": [
+      "Insert '## Quick Start' heading after the project description paragraph in README.md",
+      "Add bash code block with the two essential commands: /plugin marketplace add and /plugin install",
+      "Add one-liner explanation that skills activate automatically",
+      "Verify heading order: Quick Start appears before Skills Included",
+      "Verify diff against main shows only the Quick Start insertion",
+      "Commit changes"
+    ],
+    "passes": true
+  }
+]
