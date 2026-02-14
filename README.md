@@ -2,6 +2,16 @@
 
 A Claude Code plugin marketplace with curated skills for IBKR frontend development. These skills constrain Claude to use **only** the approved design system, components, and patterns.
 
+## Quick Start
+
+```bash
+# Add the marketplace and install
+/plugin marketplace add dodabuilt/skills-repo
+/plugin install ibkr-engineering-skills@dodabuilt-skills-repo
+```
+
+Once installed, just ask Claude to build IBKR UI — the skills activate automatically.
+
 ## Skills Included
 
 | Skill | Triggers On |

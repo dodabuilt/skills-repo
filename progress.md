@@ -1,22 +1,24 @@
 # Progress: Add a README
 
-## Status: Ready for Code
+## Status: Code Complete
 
 ## Completed
 - [x] Brainstorming — design document written (`docs/brainstorms/2026-02-13-add-readme-design.md`)
 - [x] Planning — plan and features.json written (`docs/plans/2026-02-13-add-readme-plan.md`)
+- [x] Coding — Quick Start section added to README.md and verified
 
 ## Pending
-- [ ] Coding — implement and verify Quick Start section in README.md
 - [ ] Review
 - [ ] Testing
 
 ## Notes
-- The Quick Start section was already added during brainstorming (commit `f9ebe9d`)
-- Torch (Code) should verify the existing implementation matches the plan
+- Quick Start section inserted between project description and Skills Included heading
+- Verified: heading order correct (Quick Start → Skills Included → Installation → ...)
+- Verified: diff shows only the 10-line Quick Start insertion, no unintended changes
+- Verified: both commands present (`/plugin marketplace add` and `/plugin install`)
 - This is a documentation-only change (Markdown edit to README.md)
 
 ## Feature Status
 | Feature | Status |
 |---------|--------|
-| Add Quick Start section to README.md | Not yet verified |
+| Add Quick Start section to README.md | ✅ Verified passing |

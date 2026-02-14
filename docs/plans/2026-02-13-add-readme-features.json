@@ -10,6 +10,6 @@
       "Verify diff against main shows only the Quick Start insertion",
       "Commit changes"
     ],
-    "passes": false
+    "passes": true
   }
 ]
